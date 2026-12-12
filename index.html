@@ -135,6 +135,8 @@
   .btn--ghost { background: var(--surface); color: var(--text); }
   .btn--ghost:hover { background: var(--line); color: var(--text); }
   .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn { white-space: nowrap; overflow-wrap: normal; }
+  @media (max-width: 359px) { .btn { font-size: 15px; padding: 0 16px; } }
 
   /* Hero */
   .hero { padding-top: 48px; }
